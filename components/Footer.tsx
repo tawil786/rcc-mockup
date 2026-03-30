@@ -1,3 +1,4 @@
+import RccLogo from "@/components/RccLogo";
 import Link from "next/link";
 import type { ReactNode } from "react";
 
@@ -19,8 +20,8 @@ export default function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-4 lg:gap-10">
           <div>
-            <p className="font-serif text-lg font-semibold">Rachel Carson Council</p>
-            <p className="mt-3 max-w-xs text-sm leading-relaxed text-white/75">
+            <RccLogo variant="onDark" />
+            <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/75">
               Science, policy, and education for environmental health and justice.
             </p>
             <div className="mt-6 flex flex-wrap gap-4">

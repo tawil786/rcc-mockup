@@ -1,5 +1,6 @@
 "use client";
 
+import RccLogo from "@/components/RccLogo";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 
@@ -30,12 +31,7 @@ export default function Navbar() {
     >
       <div className="mx-auto flex max-w-7xl items-center px-4 py-3 sm:px-6 lg:px-8">
         <div className="flex min-w-0 flex-1 justify-start">
-          <Link
-            href="#"
-            className="truncate font-serif text-lg font-semibold tracking-tight text-forest sm:text-xl"
-          >
-            Rachel Carson Council
-          </Link>
+          <RccLogo priority />
         </div>
 
         <nav

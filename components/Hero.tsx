@@ -51,7 +51,7 @@ export default function Hero() {
         <h1 className="font-serif text-3xl font-semibold leading-tight tracking-tight text-white text-balance sm:text-4xl md:text-5xl lg:text-[3.25rem]">
           Protecting Our Planet. Inspiring the Next Generation.
         </h1>
-        <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/92 sm:text-lg">
+        <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white drop-shadow-[0_1px_2px_rgba(0,0,0,0.45)] sm:text-lg">
           The Rachel Carson Council advances environmental health, sustainability, and justice through
           science, policy, and education.
         </p>
